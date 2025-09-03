@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Customer - Mazer</title>
+
+  <link rel="shortcut icon" href="./assets/compiled/svg/favicon.svg" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/compiled/css/app.css">
+  <link rel="stylesheet" href="./assets/compiled/css/app-dark.css">
+</head>
+
+<body>
+  <div id="app">
+    <div id="main" class="layout-navbar navbar-fixed">
+      <header class="mb-4">
+        <nav class="navbar navbar-expand navbar-light">
+          <a class="navbar-brand" href="form-validation-parsley.html">Tugas Day 8</a>
+        </nav>
+      </header>
+
+      <div class="page-heading">
+        <h3>Edit Customer</h3>
+      </div>
+
+      <div class="page-content">
+        <section class="row">
+          <div class="col-12 col-md-6">
+            <div class="card">
+              <div class="card-header">
+                <h4>Form Edit</h4>
+              </div>
+              <div class="card-body">
+                <form action="#" method="post">
+                  <div class="form-group mb-3">
+                    <label for="id">Customer ID</label>
+                    <input type="text" class="form-control" id="id" name="id" value="1" readonly>
+                  </div>
+
+                  <div class="form-group mb-3">
+                    <label for="nama">Nama</label>
+                    <input type="text" class="form-control" id="nama" name="nama" value="Budi Santoso">
+                  </div>
+
+                  <div class="form-group mb-3">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" value="budi@example.com">
+                  </div>
+
+                  <div class="form-group mb-3">
+                    <label for="telepon">Telepon</label>
+                    <input type="text" class="form-control" id="telepon" name="telepon" value="08123456789">
+                  </div>
+
+                  <button type="submit" class="btn btn-primary">Simpan</button>
+                  <a href="form-validation-parsley.html" class="btn btn-secondary">Kembali</a>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./assets/static/js/components/dark.js"></script>
+  <script src="./assets/extensions/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+  <script src="./assets/compiled/js/app.js"></script>
+</body>
+
+</html>
